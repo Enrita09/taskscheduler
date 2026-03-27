@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.Title}} - GoQueue</title>
+    <link rel="stylesheet" href="/static/style.css?v=3">
+</head>
+<body>
+    <!-- Header -->
+    <div class="glass-header">
+        <h1>🚀 GoQueue</h1>
+        <p>E-commerce Order Processing System</p>
+        <div class="nav-bar">
+            <a href="/" class="nav-link active">Dashboard</a>
+            <a href="/submit" class="nav-link">Submit Order</a>
+            {{if .User}}
+                <a href="/logout" class="nav-link">Logout</a>
+            {{else}}
+                <a href="/login" class="nav-link">Login</a>
+                <a href="/register" class="nav-link">Register</a>
+            {{end}}
+        </div>
+        {{if .User}}
+        <div class="user-info">
+            Welcome, <b>{{.User.Username}}</b> ({{.User.Role}})
+        </div>
+        {{end}}
+    </div>
+
+    <div class="container">
+        <h1 style="text-align: center; color: var(--gray-700); margin-bottom: 30px; font-size: 1.8em;">Dashboard</h1>
+        
+        <!-- Statistics Grid -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">{{.TotalJobs}}</div>
+                <div class="stat-label">Total Jobs</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">{{.Completed}}</div>
+                <div class="stat-label">Completed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">{{.Processing}}</div>
+                <div class="stat-label">Processing</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">{{.Failed}}</div>
+                <div class="stat-label">Failed</div>
+            </div>
+        </div>
+
+        <!-- Worker Pool Status -->
+        <div class="card">
+            <h2>👷 Worker Pool Status</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 20px;">
+                <div style="padding: 12px; background: var(--gray-50); border-radius: 8px; border-left: 4px solid var(--primary);">
+                    <h3 style="margin: 0 0 4px 0;">Active Workers</h3>
+                    <div style="font-size: 1.8em; font-weight: 700; color: var(--primary);">{{.ActiveWorkers}}/{{.TotalWorkers}}</div>
+                </div>
+                <div style="padding: 12px; background: var(--gray-50); border-radius: 8px; border-left: 4px solid var(--accent);">
+                    <h3 style="margin: 0 0 4px 0;">Queue Size</h3>
+                    <div style="font-size: 1.8em; font-weight: 700; color: var(--accent);">{{.QueueSize}}</div>
+                </div>
+            </div>
+            
+            <ul class="worker-list">
+                {{range .Workers}}
+                <li class="worker-item {{if .IsBusy}}busy{{else}}idle{{end}}">
+                    <span>
+                        {{if .IsBusy}}
+                            ▶️ [Worker {{.ID}}] Processing: {{.CurrentJob}}
+                        {{else}}
+                            💤 [Worker {{.ID}}] Idle
+                        {{end}}
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">{{.JobsCompleted}} completed</span>
+                </li>
+                {{end}}
+            </ul>
+        </div>
+
+        <!-- Recent Jobs Table -->
+        <div class="card">
+            <h2>📋 Recent Jobs</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Job ID</th>
+                        <th>Type</th>
+                        <th>Order ID</th>
+                        <th>Priority</th>
+                        <th>Status</th>
+                        <th>Created</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{range .RecentJobs}}
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">{{.ID}}</code></td>
+                        <td>{{.Type}}</td>
+                        <td><strong>{{.OrderID}}</strong></td>
+                        <td><span class="priority-{{.PriorityClass}}">{{.Priority}}</span></td>
+                        <td class="status-{{.StatusClass}}">{{.Status}}</td>
+                        <td style="color: var(--gray-600);">{{.CreatedAt}}</td>
+                    </tr>
+                    {{end}}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="card">
+            <h2>🎮 Quick Actions</h2>
+            <div class="button-group">
+                <a href="/submit"><button class="btn btn-primary">📝 Submit New Order</button></a>
+                <button class="btn btn-secondary" onclick="simulateFlashSale()">⚡ Flash Sale (100)</button>
+                <button class="btn btn-danger" onclick="clearJobs()">🗑️ Clear All</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+    <script>
+        // Auto-refresh every 2 seconds
+        setTimeout(function() {
+            location.reload();
+        }, 2000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+{{define "submit.html"}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.Title}} - GoQueue</title>
+    <link rel="stylesheet" href="/static/style.css?v=3">
+</head>
+<body>
+    <!-- Header -->
+    <div class="glass-header">
+        <h1>🚀 GoQueue</h1>
+        <p>E-commerce Order Processing System</p>
+        <div class="nav-bar">
+            <a href="/" class="nav-link">Dashboard</a>
+            <a href="/submit" class="nav-link active">Submit Order</a>
+            {{if .User}}
+                <a href="/logout" class="nav-link">Logout</a>
+            {{else}}
+                <a href="/login" class="nav-link">Login</a>
+                <a href="/register" class="nav-link">Register</a>
+            {{end}}
+        </div>
+        {{if .User}}
+        <div class="user-info">
+            Welcome, <b>{{.User.Username}}</b> ({{.User.Role}})
+        </div>
+        {{end}}
+    </div>
+
+    <div class="container">
+        <div class="card" style="max-width: 600px; margin: 0 auto;">
+            <h2>📝 Submit New Order</h2>
+            
+            <form action="/api/submit-order" method="POST">
+                <div class="form-group">
+                    <label for="order_id">Order ID</label>
+                    <input type="text" id="order_id" name="order_id" 
+                           placeholder="e.g., ORD-001" required autofocus>
+                </div>
+                
+                <div class="form-group">
+                    <label for="priority">Priority Level</label>
+                    <select id="priority" name="priority" required>
+                        <option value="Critical">🔴 Critical - Urgent</option>
+                        <option value="High">🟠 High - Important</option>
+                        <option value="Medium" selected>🟡 Medium - Normal</option>
+                        <option value="Low">🟢 Low - Flexible</option>
+                    </select>
+                </div>
+                
+                <div class="button-group">
+                    <button type="submit" class="btn btn-primary">Submit Order</button>
+                    <a href="/"><button type="button" class="btn btn-secondary">Back to Dashboard</button></a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
+{{end}}

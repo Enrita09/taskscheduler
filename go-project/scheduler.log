@@ -1,0 +1,42 @@
+[SCHEDULER] 2026/03/27 10:59:35 main.go:98: Shutdown Server ...
+[SCHEDULER] 2026/03/27 10:59:40 main.go:107: timeout of 5 seconds.
+[SCHEDULER] 2026/03/27 10:59:40 main.go:109: Server exiting
+[SCHEDULER] 2026/03/27 10:59:53 handlers.go:54: [ANALYTICS] Mean: 0.00s, Median: 0.00s, StdDev: NaNs
+[SCHEDULER] 2026/03/27 10:59:55 handlers.go:54: [ANALYTICS] Mean: 0.00s, Median: 0.00s, StdDev: NaNs
+[SCHEDULER] 2026/03/27 10:59:57 handlers.go:54: [ANALYTICS] Mean: 0.00s, Median: 0.00s, StdDev: NaNs
+[SCHEDULER] 2026/03/27 11:00:03 handlers.go:54: [ANALYTICS] Mean: 0.00s, Median: 0.00s, StdDev: NaNs
+[SCHEDULER] 2026/03/27 11:00:05 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.40s, StdDev: 0.40s
+[SCHEDULER] 2026/03/27 11:00:14 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.40s, StdDev: 0.40s
+[SCHEDULER] 2026/03/27 11:01:41 handlers.go:54: [ANALYTICS] Mean: 1.38s, Median: 1.34s, StdDev: 0.49s
+[SCHEDULER] 2026/03/27 11:01:43 handlers.go:54: [ANALYTICS] Mean: 1.38s, Median: 1.34s, StdDev: 0.49s
+[SCHEDULER] 2026/03/27 11:01:55 handlers.go:54: [ANALYTICS] Mean: 1.38s, Median: 1.34s, StdDev: 0.49s
+[SCHEDULER] 2026/03/27 11:01:57 handlers.go:54: [ANALYTICS] Mean: 1.29s, Median: 1.22s, StdDev: 0.51s
+[SCHEDULER] 2026/03/27 11:01:59 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:02:01 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:02:03 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:02:06 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:02:08 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:02:10 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:02:12 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:10:43 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:10:45 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:11:04 auth.go:25: username: neha02
+[SCHEDULER] 2026/03/27 11:11:04 auth.go:26: password: 0902
+[SCHEDULER] 2026/03/27 11:11:04 auth.go:27: role: user
+[SCHEDULER] 2026/03/27 11:11:14 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:11:16 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:11:19 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:11:21 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:11:23 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:11:25 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:11:27 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:33:55 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:33:57 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:34:05 handlers.go:54: [ANALYTICS] Mean: 1.37s, Median: 1.28s, StdDev: 0.59s
+[SCHEDULER] 2026/03/27 11:34:07 handlers.go:54: [ANALYTICS] Mean: 1.35s, Median: 1.39s, StdDev: 0.54s
+[SCHEDULER] 2026/03/27 11:34:09 handlers.go:54: [ANALYTICS] Mean: 1.40s, Median: 1.39s, StdDev: 0.56s
+[SCHEDULER] 2026/03/27 11:34:12 handlers.go:54: [ANALYTICS] Mean: 1.40s, Median: 1.39s, StdDev: 0.56s
+[SCHEDULER] 2026/03/27 11:34:15 handlers.go:54: [ANALYTICS] Mean: 1.40s, Median: 1.39s, StdDev: 0.56s
+[SCHEDULER] 2026/03/27 11:40:35 main.go:98: Shutdown Server ...
+[SCHEDULER] 2026/03/27 11:40:40 main.go:107: timeout of 5 seconds.
+[SCHEDULER] 2026/03/27 11:40:40 main.go:109: Server exiting

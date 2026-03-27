@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Submitted Orders</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+
+        .back {
+            margin-top: 15px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+<h2>📦 Submitted Orders</h2>
+
+<table id="ordersTable">
+    <thead>
+        <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Amount</th>
+            <th>Priority</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan="5">Loading...</td>
+        </tr>
+    </tbody>
+</table>
+
+<a class="back" href="/">⬅ Back to Dashboard</a>
+
+<script>
+fetch('/api/orders')
+    .then(res => res.json())
+    .then(data => {
+        const tbody = document.querySelector('#ordersTable tbody');
+        tbody.innerHTML = '';
+
+        if (data.length === 0) {
+            tbody.innerHTML = '<tr><td colspan="5">No orders found</td></tr>';
+            return;
+        }
+
+        data.forEach(order => {
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${order.order_id}</td>
+                <td>${order.customer}</td>
+                <td>${order.amount}</td>
+                <td>${order.priority}</td>
+                <td>${order.status}</td>
+            `;
+            tbody.appendChild(row);
+        });
+    })
+    .catch(err => {
+        console.error(err);
+        document.querySelector('#ordersTable tbody').innerHTML =
+            '<tr><td colspan="5">Failed to load orders</td></tr>';
+    });
+</script>
+
+</body>
+</html>

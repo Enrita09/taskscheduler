@@ -1,0 +1,289 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - GoQueue</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    
+    <div class="glass-header">
+        <h1>🚀 GoQueue</h1>
+        <p>E-commerce Order Processing System</p>
+        <div class="nav-bar">
+            <a href="/" class="nav-link active">Dashboard</a>
+            <a href="/submit" class="nav-link">Submit Order</a>
+            
+                <a href="/logout" class="nav-link">Logout</a>
+            
+        </div>
+        
+        <div class="user-info">
+            Welcome, <b>15</b> (admin)
+        </div>
+        
+    </div>
+
+    <div class="container">
+        <h1 style="text-align: center; color: var(--gray-700); margin-bottom: 30px; font-size: 1.8em;">Dashboard</h1>
+        
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">500</div>
+                <div class="stat-label">Total Jobs</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">440</div>
+                <div class="stat-label">Completed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">0</div>
+                <div class="stat-label">Processing</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">60</div>
+                <div class="stat-label">Failed</div>
+            </div>
+        </div>
+
+        
+        <div class="card">
+            <h2>👷 Worker Pool Status</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 20px;">
+                <div style="padding: 12px; background: var(--gray-50); border-radius: 8px; border-left: 4px solid var(--primary);">
+                    <h3 style="margin: 0 0 4px 0;">Active Workers</h3>
+                    <div style="font-size: 1.8em; font-weight: 700; color: var(--primary);">0/10</div>
+                </div>
+                <div style="padding: 12px; background: var(--gray-50); border-radius: 8px; border-left: 4px solid var(--accent);">
+                    <h3 style="margin: 0 0 4px 0;">Queue Size</h3>
+                    <div style="font-size: 1.8em; font-weight: 700; color: var(--accent);">0</div>
+                </div>
+            </div>
+            
+            <ul class="worker-list">
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 1] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">51 completed</span>
+                </li>
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 2] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">39 completed</span>
+                </li>
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 3] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">44 completed</span>
+                </li>
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 4] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">44 completed</span>
+                </li>
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 5] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">49 completed</span>
+                </li>
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 6] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">43 completed</span>
+                </li>
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 7] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">43 completed</span>
+                </li>
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 8] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">42 completed</span>
+                </li>
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 9] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">39 completed</span>
+                </li>
+                
+                <li class="worker-item idle">
+                    <span>
+                        
+                            💤 [Worker 10] Idle
+                        
+                    </span>
+                    <span style="color: var(--gray-600); font-weight: 500;">46 completed</span>
+                </li>
+                
+            </ul>
+        </div>
+
+        
+        <div class="card">
+            <h2>📋 Recent Jobs</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Job ID</th>
+                        <th>Type</th>
+                        <th>Order ID</th>
+                        <th>Priority</th>
+                        <th>Status</th>
+                        <th>Created</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-097-2</code></td>
+                        <td>Inventory Update</td>
+                        <td><strong>FLASH-097</strong></td>
+                        <td><span class="priority-high">High</span></td>
+                        <td class="status-completed">✅ Completed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-096-5</code></td>
+                        <td>Warehouse Notification</td>
+                        <td><strong>FLASH-096</strong></td>
+                        <td><span class="priority-low">Low</span></td>
+                        <td class="status-completed">✅ Completed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-096-1</code></td>
+                        <td>Payment Processing</td>
+                        <td><strong>FLASH-096</strong></td>
+                        <td><span class="priority-critical">Critical</span></td>
+                        <td class="status-completed">✅ Completed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-029-4</code></td>
+                        <td>Invoice Generation</td>
+                        <td><strong>FLASH-029</strong></td>
+                        <td><span class="priority-high">High</span></td>
+                        <td class="status-completed">✅ Completed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-021-2</code></td>
+                        <td>Inventory Update</td>
+                        <td><strong>FLASH-021</strong></td>
+                        <td><span class="priority-high">High</span></td>
+                        <td class="status-failed">❌ Failed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-100-2</code></td>
+                        <td>Inventory Update</td>
+                        <td><strong>FLASH-100</strong></td>
+                        <td><span class="priority-high">High</span></td>
+                        <td class="status-completed">✅ Completed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-095-3</code></td>
+                        <td>Email Confirmation</td>
+                        <td><strong>FLASH-095</strong></td>
+                        <td><span class="priority-high">High</span></td>
+                        <td class="status-failed">❌ Failed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-078-5</code></td>
+                        <td>Warehouse Notification</td>
+                        <td><strong>FLASH-078</strong></td>
+                        <td><span class="priority-low">Low</span></td>
+                        <td class="status-completed">✅ Completed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-053-3</code></td>
+                        <td>Email Confirmation</td>
+                        <td><strong>FLASH-053</strong></td>
+                        <td><span class="priority-high">High</span></td>
+                        <td class="status-completed">✅ Completed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                    <tr>
+                        <td><code style="background: var(--gray-100); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em;">J-FLASH-019-1</code></td>
+                        <td>Payment Processing</td>
+                        <td><strong>FLASH-019</strong></td>
+                        <td><span class="priority-critical">Critical</span></td>
+                        <td class="status-completed">✅ Completed</td>
+                        <td style="color: var(--gray-600);">20:05:57</td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </div>
+
+        
+        <div class="card">
+            <h2>🎮 Quick Actions</h2>
+            <div class="button-group">
+                <a href="/submit"><button class="btn btn-primary">📝 Submit New Order</button></a>
+                <button class="btn btn-secondary" onclick="simulateFlashSale()">⚡ Flash Sale (100)</button>
+                <button class="btn btn-danger" onclick="clearJobs()">🗑️ Clear All</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+    <script>
+        
+        setTimeout(function() {
+            location.reload();
+        }, 2000);
+    </script>
+</body>
+</html>
